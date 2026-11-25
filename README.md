@@ -3,21 +3,21 @@
 
 ## Recent GitHub Activity
 
-**2026-11-19** — pushed `main` to [arrazyfathan/kbbi](https://github.com/arrazyfathan/kbbi) at `183ed0f`
+**2026-11-24** — pushed `main` to [arrazyfathan/landing-page](https://github.com/arrazyfathan/landing-page) at `7a2ca34`
 
-**2026-11-19** — pushed `main` to [arrazyfathan/kbbi](https://github.com/arrazyfathan/kbbi) at `cf4c245`
+**2026-11-24** — pushed `main` to [arrazyfathan/landing-page](https://github.com/arrazyfathan/landing-page) at `1ec854b`
 
-**2026-11-19** — pushed `main` to [arrazyfathan/kbbi-kmp](https://github.com/arrazyfathan/kbbi-kmp) at `2f781d2`
+**2026-11-24** — pushed `main` to [arrazyfathan/landing-page](https://github.com/arrazyfathan/landing-page) at `05e8e16`
 
-**2026-11-19** — watched repository [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot)
+**2026-11-24** — pushed `main` to [arrazyfathan/landing-page](https://github.com/arrazyfathan/landing-page) at `25a02f0`
 
-**2026-11-19** — watched repository [super-productivity/super-productivity](https://github.com/super-productivity/super-productivity)
+**2026-11-23** — pushed `main` to [arrazyfathan/cv](https://github.com/arrazyfathan/cv) at `ee889a5`
 
-**2026-11-17** — pushed `main` to [arrazyfathan/Lerun](https://github.com/arrazyfathan/Lerun) at `e758ae1`
+**2026-11-23** — pushed `main` to [arrazyfathan/landing-page](https://github.com/arrazyfathan/landing-page) at `48986e8`
 
-**2026-11-18** — watched repository [arhen/nodwarden](https://github.com/arhen/nodwarden)
+**2026-11-24** — watched repository [google-gemini/gemini-api-cli](https://github.com/google-gemini/gemini-api-cli)
 
-**2026-11-18** — watched repository [mrkai77/Loop](https://github.com/mrkai77/Loop)
+**2026-11-24** — pushed `main` to [arrazyfathan/landing-page](https://github.com/arrazyfathan/landing-page) at `2e3a55c`
                 
 <sub>Auto-updated from GitHub activity. Inspired by <a href="https://github.com/ZacSweers/ZacSweers/">Zac Sweers' auto-updating profile README</a>.</sub>
 
