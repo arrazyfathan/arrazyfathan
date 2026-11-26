@@ -3,21 +3,21 @@
 
 ## Recent GitHub Activity
 
+**2026-11-25** — pushed `main` to [arrazyfathan/landing-page](https://github.com/arrazyfathan/landing-page) at `37e5855`
+
+**2026-11-23** — pushed `main` to [arrazyfathan/cv-astro](https://github.com/arrazyfathan/cv-astro) at `9916ff3`
+
+**2026-11-23** — pushed `main` to [arrazyfathan/landing-page](https://github.com/arrazyfathan/landing-page) at `6fe378b`
+
+**2026-11-24** — pushed `main` to [arrazyfathan/landing-page](https://github.com/arrazyfathan/landing-page) at `1d45017`
+
+**2026-11-24** — watched repository [zenbu-labs/terminal-browser](https://github.com/zenbu-labs/terminal-browser)
+
+**2026-11-24** — pushed `main` to [arrazyfathan/landing-page](https://github.com/arrazyfathan/landing-page) at `5d0de16`
+
 **2026-11-24** — pushed `main` to [arrazyfathan/landing-page](https://github.com/arrazyfathan/landing-page) at `7a2ca34`
 
 **2026-11-24** — pushed `main` to [arrazyfathan/landing-page](https://github.com/arrazyfathan/landing-page) at `1ec854b`
-
-**2026-11-24** — pushed `main` to [arrazyfathan/landing-page](https://github.com/arrazyfathan/landing-page) at `05e8e16`
-
-**2026-11-24** — pushed `main` to [arrazyfathan/landing-page](https://github.com/arrazyfathan/landing-page) at `25a02f0`
-
-**2026-11-23** — pushed `main` to [arrazyfathan/cv](https://github.com/arrazyfathan/cv) at `ee889a5`
-
-**2026-11-23** — pushed `main` to [arrazyfathan/landing-page](https://github.com/arrazyfathan/landing-page) at `48986e8`
-
-**2026-11-24** — watched repository [google-gemini/gemini-api-cli](https://github.com/google-gemini/gemini-api-cli)
-
-**2026-11-24** — pushed `main` to [arrazyfathan/landing-page](https://github.com/arrazyfathan/landing-page) at `2e3a55c`
                 
 <sub>Auto-updated from GitHub activity. Inspired by <a href="https://github.com/ZacSweers/ZacSweers/">Zac Sweers' auto-updating profile README</a>.</sub>
 
