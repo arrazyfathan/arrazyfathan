@@ -3,6 +3,10 @@
 
 ## Recent GitHub Activity
 
+**2026-11-27** — pushed `main` to [arrazyfathan/kbbi](https://github.com/arrazyfathan/kbbi) at `fb40415`
+
+**2026-11-26** — pushed `main` to [arrazyfathan/landing-page](https://github.com/arrazyfathan/landing-page) at `4b255b0`
+
 **2026-11-27** — pushed `main` to [arrazyfathan/landing-page](https://github.com/arrazyfathan/landing-page) at `a0ca4e7`
 
 **2026-11-26** — pushed `main` to [arrazyfathan/landing-page](https://github.com/arrazyfathan/landing-page) at `4ad09f0`
@@ -14,10 +18,6 @@
 **2026-11-26** — pushed `main` to [arrazyfathan/cv-astro](https://github.com/arrazyfathan/cv-astro) at `cb3af02`
 
 **2026-11-26** — pushed `main` to [arrazyfathan/landing-page](https://github.com/arrazyfathan/landing-page) at `c0e06cb`
-
-**2026-11-25** — pushed `main` to [arrazyfathan/landing-page](https://github.com/arrazyfathan/landing-page) at `d9aa261`
-
-**2026-11-25** — pushed `main` to [arrazyfathan/landing-page](https://github.com/arrazyfathan/landing-page) at `0ec4fc5`
                 
 <sub>Auto-updated from GitHub activity. Inspired by <a href="https://github.com/ZacSweers/ZacSweers/">Zac Sweers' auto-updating profile README</a>.</sub>
 
