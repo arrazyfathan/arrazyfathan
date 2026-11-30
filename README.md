@@ -1,5 +1,10 @@
-![Ar Razy Fathan Rabbani Banner](https://github.com/arrazyfathan/arrazyfathan/blob/main/media/banner-dark.png#gh-dark-mode-only)
-![Ar Razy Fathan Rabbani Banner](https://github.com/arrazyfathan/arrazyfathan/blob/main/media/banner-light.png#gh-light-mode-only)
+<a href="https://arrazyfathan.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="media/banners/banner-green-dark.webp">
+    <source media="(prefers-color-scheme: light)" srcset="media/banners/banner-green-light.webp">
+    <img alt="Ar Razy Fathan Rabbani — Mobile Engineer (Android &amp; iOS)" src="media/banners/banner-green-light.webp">
+  </picture>
+</a>
 
 ## Recent GitHub Activity
 
