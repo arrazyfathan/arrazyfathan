@@ -1,28 +1,26 @@
 <a href="https://arrazyfathan.com">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="media/banners/banner-blue-dark.webp">
-    <source media="(prefers-color-scheme: light)" srcset="media/banners/banner-blue-light.webp">
-    <img alt="Ar Razy Fathan Rabbani — Mobile Engineer (Android &amp; iOS)" src="media/banners/banner-blue-light.webp">
+    <source media="(prefers-color-scheme: dark)" srcset="media/banners/banner-sand-dark.webp">
+    <source media="(prefers-color-scheme: light)" srcset="media/banners/banner-sand-light.webp">
+    <img alt="Ar Razy Fathan Rabbani — Mobile Engineer (Android &amp; iOS)" src="media/banners/banner-sand-light.webp">
   </picture>
 </a>
 
 ## Recent GitHub Activity
 
-**2026-11-29** — pushed `main` to [arrazyfathan/kbbi-kmp](https://github.com/arrazyfathan/kbbi-kmp) at `00eba38`
+**2026-12-02** — opened issue [#12](https://github.com/arrazyfathan/nitro-newsapp/issues/12) on [arrazyfathan/nitro-newsapp](https://github.com/arrazyfathan/nitro-newsapp): "[11/11] CI/CD Pipelines: GitHub Actions Quality Gates, Android/iOS Native Builds & Release Workflows"
 
-**2026-11-27** — pushed `main` to [arrazyfathan/kbbi](https://github.com/arrazyfathan/kbbi) at `fb40415`
+**2026-12-02** — opened issue [#11](https://github.com/arrazyfathan/nitro-newsapp/issues/11) on [arrazyfathan/nitro-newsapp](https://github.com/arrazyfathan/nitro-newsapp): "[EPIC] Today News App — 1:1 Android → NitroUI Migration Roadmap (0% → 100%)"
 
-**2026-11-26** — pushed `main` to [arrazyfathan/landing-page](https://github.com/arrazyfathan/landing-page) at `4b255b0`
+**2026-12-02** — opened issue [#10](https://github.com/arrazyfathan/nitro-newsapp/issues/10) on [arrazyfathan/nitro-newsapp](https://github.com/arrazyfathan/nitro-newsapp): "[10/10] Full Testing Pyramid (Bun Unit/Integration Tests, Maestro E2E & iOS/Android Build Verification)"
 
-**2026-11-27** — pushed `main` to [arrazyfathan/landing-page](https://github.com/arrazyfathan/landing-page) at `a0ca4e7`
+**2026-12-02** — opened issue [#9](https://github.com/arrazyfathan/nitro-newsapp/issues/9) on [arrazyfathan/nitro-newsapp](https://github.com/arrazyfathan/nitro-newsapp): "[09/10] Article Detail Reader Screen & Dev-Only Pluto-Style In-App Inspector"
 
-**2026-11-26** — pushed `main` to [arrazyfathan/landing-page](https://github.com/arrazyfathan/landing-page) at `4ad09f0`
+**2026-12-02** — opened issue [#8](https://github.com/arrazyfathan/nitro-newsapp/issues/8) on [arrazyfathan/nitro-newsapp](https://github.com/arrazyfathan/nitro-newsapp): "[08/10] Bookmarks Screen (Grid/List Toggle) & Real-Time Debounced Search Feature"
 
-**2026-11-26** — pushed `main` to [arrazyfathan/landing-page](https://github.com/arrazyfathan/landing-page) at `515b64b`
+**2026-12-02** — opened issue [#7](https://github.com/arrazyfathan/nitro-newsapp/issues/7) on [arrazyfathan/nitro-newsapp](https://github.com/arrazyfathan/nitro-newsapp): "[07/10] Navigation Architecture, Splash Screen & Top Headlines Feature (Infinite Feed)"
 
-**2026-11-26** — pushed `main` to [arrazyfathan/landing-page](https://github.com/arrazyfathan/landing-page) at `baf2b6e`
-
-**2026-11-26** — pushed `main` to [arrazyfathan/cv-astro](https://github.com/arrazyfathan/cv-astro) at `cb3af02`
+**2026-12-02** — opened issue [#6](https://github.com/arrazyfathan/nitro-newsapp/issues/6) on [arrazyfathan/nitro-newsapp](https://github.com/arrazyfathan/nitro-newsapp): "[06/10] Custom Nitro v1 Native WebView Module (Modules/WebView — iOS WKWebView & Android WebView)"
                 
 <sub>Auto-updated from GitHub activity. Inspired by <a href="https://github.com/ZacSweers/ZacSweers/">Zac Sweers' auto-updating profile README</a>.</sub>
 
