@@ -1,12 +1,14 @@
 <a href="https://arrazyfathan.com">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="media/banners/banner-green-dark.webp">
-    <source media="(prefers-color-scheme: light)" srcset="media/banners/banner-green-light.webp">
-    <img alt="Ar Razy Fathan Rabbani — Mobile Engineer (Android &amp; iOS)" src="media/banners/banner-green-light.webp">
+    <source media="(prefers-color-scheme: dark)" srcset="media/banners/banner-blue-dark.webp">
+    <source media="(prefers-color-scheme: light)" srcset="media/banners/banner-blue-light.webp">
+    <img alt="Ar Razy Fathan Rabbani — Mobile Engineer (Android &amp; iOS)" src="media/banners/banner-blue-light.webp">
   </picture>
 </a>
 
 ## Recent GitHub Activity
+
+**2026-12-11** — pushed `main` to [arrazyfathan/kbbi](https://github.com/arrazyfathan/kbbi) at `3e3c212`
 
 **2026-12-10** — pushed `main` to [arrazyfathan/cv-astro](https://github.com/arrazyfathan/cv-astro) at `bc19cb0`
 
@@ -21,8 +23,6 @@
 **2026-12-11** — opened issue [#6](https://github.com/arrazyfathan/PocketRig/issues/6) on [arrazyfathan/PocketRig](https://github.com/arrazyfathan/PocketRig): "feat(tiles): add Quick Settings tile for Network Simulation toggle"
 
 **2026-12-08** — pushed `main` to [arrazyfathan/PocketRig](https://github.com/arrazyfathan/PocketRig) at `4a887ff`
-
-**2026-12-09** — watched repository [bilalgursen/liquid-glass](https://github.com/bilalgursen/liquid-glass)
                 
 <sub>Auto-updated from GitHub activity. Inspired by <a href="https://github.com/ZacSweers/ZacSweers/">Zac Sweers' auto-updating profile README</a>.</sub>
 
