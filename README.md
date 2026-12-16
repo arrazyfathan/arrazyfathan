@@ -1,12 +1,20 @@
 <a href="https://arrazyfathan.com">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="media/banners/banner-blue-dark.webp">
-    <source media="(prefers-color-scheme: light)" srcset="media/banners/banner-blue-light.webp">
-    <img alt="Ar Razy Fathan Rabbani — Mobile Engineer (Android &amp; iOS)" src="media/banners/banner-blue-light.webp">
+    <source media="(prefers-color-scheme: dark)" srcset="media/banners/banner-maroon-dark.webp">
+    <source media="(prefers-color-scheme: light)" srcset="media/banners/banner-maroon-light.webp">
+    <img alt="Ar Razy Fathan Rabbani — Mobile Engineer (Android &amp; iOS)" src="media/banners/banner-maroon-light.webp">
   </picture>
 </a>
 
 ## Recent GitHub Activity
+
+**2026-12-15** — pushed `main` to [arrazyfathan/landing-page](https://github.com/arrazyfathan/landing-page) at `835a62f`
+
+**2026-12-14** — watched repository [DeepanshuMishraa/leaf](https://github.com/DeepanshuMishraa/leaf)
+
+**2026-12-13** — pushed `main` to [arrazyfathan/PocketRig](https://github.com/arrazyfathan/PocketRig) at `6761b0e`
+
+**2026-12-13** — closed issue [#6](https://github.com/arrazyfathan/PocketRig/issues/6) on [arrazyfathan/PocketRig](https://github.com/arrazyfathan/PocketRig): "feat(tiles): add Quick Settings tile for Network Simulation toggle"
 
 **2026-12-11** — pushed `main` to [arrazyfathan/kbbi](https://github.com/arrazyfathan/kbbi) at `3e3c212`
 
@@ -15,14 +23,6 @@
 **2026-12-11** — pushed `main` to [arrazyfathan/PocketRig](https://github.com/arrazyfathan/PocketRig) at `54e50ee`
 
 **2026-12-11** — watched repository [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai)
-
-**2026-12-11** — pushed `main` to [arrazyfathan/kbbi](https://github.com/arrazyfathan/kbbi) at `825305f`
-
-**2026-12-09** — pushed `main` to [arrazyfathan/PocketRig](https://github.com/arrazyfathan/PocketRig) at `788b451`
-
-**2026-12-11** — opened issue [#6](https://github.com/arrazyfathan/PocketRig/issues/6) on [arrazyfathan/PocketRig](https://github.com/arrazyfathan/PocketRig): "feat(tiles): add Quick Settings tile for Network Simulation toggle"
-
-**2026-12-08** — pushed `main` to [arrazyfathan/PocketRig](https://github.com/arrazyfathan/PocketRig) at `4a887ff`
                 
 <sub>Auto-updated from GitHub activity. Inspired by <a href="https://github.com/ZacSweers/ZacSweers/">Zac Sweers' auto-updating profile README</a>.</sub>
 
