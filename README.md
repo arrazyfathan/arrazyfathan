@@ -1,12 +1,14 @@
 <a href="https://arrazyfathan.com">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="media/banners/banner-maroon-dark.webp">
-    <source media="(prefers-color-scheme: light)" srcset="media/banners/banner-maroon-light.webp">
-    <img alt="Ar Razy Fathan Rabbani — Mobile Engineer (Android &amp; iOS)" src="media/banners/banner-maroon-light.webp">
+    <source media="(prefers-color-scheme: dark)" srcset="media/banners/banner-black-dark.webp">
+    <source media="(prefers-color-scheme: light)" srcset="media/banners/banner-black-light.webp">
+    <img alt="Ar Razy Fathan Rabbani — Mobile Engineer (Android &amp; iOS)" src="media/banners/banner-black-light.webp">
   </picture>
 </a>
 
 ## Recent GitHub Activity
+
+**2026-12-16** — watched repository [everettjf/carryseed](https://github.com/everettjf/carryseed)
 
 **2026-12-15** — pushed `main` to [arrazyfathan/landing-page](https://github.com/arrazyfathan/landing-page) at `835a62f`
 
@@ -21,8 +23,6 @@
 **2026-12-10** — pushed `main` to [arrazyfathan/cv-astro](https://github.com/arrazyfathan/cv-astro) at `bc19cb0`
 
 **2026-12-11** — pushed `main` to [arrazyfathan/PocketRig](https://github.com/arrazyfathan/PocketRig) at `54e50ee`
-
-**2026-12-11** — watched repository [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai)
                 
 <sub>Auto-updated from GitHub activity. Inspired by <a href="https://github.com/ZacSweers/ZacSweers/">Zac Sweers' auto-updating profile README</a>.</sub>
 
