@@ -1,12 +1,16 @@
 <a href="https://arrazyfathan.com">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="media/banners/banner-black-dark.webp">
-    <source media="(prefers-color-scheme: light)" srcset="media/banners/banner-black-light.webp">
-    <img alt="Ar Razy Fathan Rabbani — Mobile Engineer (Android &amp; iOS)" src="media/banners/banner-black-light.webp">
+    <source media="(prefers-color-scheme: dark)" srcset="media/banners/banner-green-dark.webp">
+    <source media="(prefers-color-scheme: light)" srcset="media/banners/banner-green-light.webp">
+    <img alt="Ar Razy Fathan Rabbani — Mobile Engineer (Android &amp; iOS)" src="media/banners/banner-green-light.webp">
   </picture>
 </a>
 
 ## Recent GitHub Activity
+
+**2026-12-16** — watched repository [fundotinc/joyride](https://github.com/fundotinc/joyride)
+
+**2026-12-16** — watched repository [stephenrobles/Protectionless](https://github.com/stephenrobles/Protectionless)
 
 **2026-12-16** — watched repository [everettjf/carryseed](https://github.com/everettjf/carryseed)
 
@@ -19,10 +23,6 @@
 **2026-12-13** — closed issue [#6](https://github.com/arrazyfathan/PocketRig/issues/6) on [arrazyfathan/PocketRig](https://github.com/arrazyfathan/PocketRig): "feat(tiles): add Quick Settings tile for Network Simulation toggle"
 
 **2026-12-11** — pushed `main` to [arrazyfathan/kbbi](https://github.com/arrazyfathan/kbbi) at `3e3c212`
-
-**2026-12-10** — pushed `main` to [arrazyfathan/cv-astro](https://github.com/arrazyfathan/cv-astro) at `bc19cb0`
-
-**2026-12-11** — pushed `main` to [arrazyfathan/PocketRig](https://github.com/arrazyfathan/PocketRig) at `54e50ee`
                 
 <sub>Auto-updated from GitHub activity. Inspired by <a href="https://github.com/ZacSweers/ZacSweers/">Zac Sweers' auto-updating profile README</a>.</sub>
 
