@@ -1,12 +1,14 @@
 <a href="https://arrazyfathan.com">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="media/banners/banner-blue-dark.webp">
-    <source media="(prefers-color-scheme: light)" srcset="media/banners/banner-blue-light.webp">
-    <img alt="Ar Razy Fathan Rabbani — Mobile Engineer (Android &amp; iOS)" src="media/banners/banner-blue-light.webp">
+    <source media="(prefers-color-scheme: dark)" srcset="media/banners/banner-sand-dark.webp">
+    <source media="(prefers-color-scheme: light)" srcset="media/banners/banner-sand-light.webp">
+    <img alt="Ar Razy Fathan Rabbani — Mobile Engineer (Android &amp; iOS)" src="media/banners/banner-sand-light.webp">
   </picture>
 </a>
 
 ## Recent GitHub Activity
+
+**2026-12-18** — created branch `feat/year-in-sport-2026` on [arrazyfathan/landing-page](https://github.com/arrazyfathan/landing-page)
 
 **2026-12-16** — pushed `main` to [arrazyfathan/landing-page](https://github.com/arrazyfathan/landing-page) at `dd55015`
 
@@ -21,8 +23,6 @@
 **2026-12-14** — watched repository [DeepanshuMishraa/leaf](https://github.com/DeepanshuMishraa/leaf)
 
 **2026-12-13** — pushed `main` to [arrazyfathan/PocketRig](https://github.com/arrazyfathan/PocketRig) at `6761b0e`
-
-**2026-12-13** — closed issue [#6](https://github.com/arrazyfathan/PocketRig/issues/6) on [arrazyfathan/PocketRig](https://github.com/arrazyfathan/PocketRig): "feat(tiles): add Quick Settings tile for Network Simulation toggle"
                 
 <sub>Auto-updated from GitHub activity. Inspired by <a href="https://github.com/ZacSweers/ZacSweers/">Zac Sweers' auto-updating profile README</a>.</sub>
 
