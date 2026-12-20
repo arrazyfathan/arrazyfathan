@@ -1,12 +1,14 @@
 <a href="https://arrazyfathan.com">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="media/banners/banner-sand-dark.webp">
-    <source media="(prefers-color-scheme: light)" srcset="media/banners/banner-sand-light.webp">
-    <img alt="Ar Razy Fathan Rabbani — Mobile Engineer (Android &amp; iOS)" src="media/banners/banner-sand-light.webp">
+    <source media="(prefers-color-scheme: dark)" srcset="media/banners/banner-espresso-dark.webp">
+    <source media="(prefers-color-scheme: light)" srcset="media/banners/banner-espresso-light.webp">
+    <img alt="Ar Razy Fathan Rabbani — Mobile Engineer (Android &amp; iOS)" src="media/banners/banner-espresso-light.webp">
   </picture>
 </a>
 
 ## Recent GitHub Activity
+
+**2026-12-19** — watched repository [satvikpandurangi/MiBandNavigator](https://github.com/satvikpandurangi/MiBandNavigator)
 
 **2026-12-18** — created branch `feat/year-in-sport-2026` on [arrazyfathan/landing-page](https://github.com/arrazyfathan/landing-page)
 
@@ -21,8 +23,6 @@
 **2026-12-15** — pushed `main` to [arrazyfathan/landing-page](https://github.com/arrazyfathan/landing-page) at `835a62f`
 
 **2026-12-14** — watched repository [DeepanshuMishraa/leaf](https://github.com/DeepanshuMishraa/leaf)
-
-**2026-12-13** — pushed `main` to [arrazyfathan/PocketRig](https://github.com/arrazyfathan/PocketRig) at `6761b0e`
                 
 <sub>Auto-updated from GitHub activity. Inspired by <a href="https://github.com/ZacSweers/ZacSweers/">Zac Sweers' auto-updating profile README</a>.</sub>
 
