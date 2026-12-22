@@ -1,12 +1,14 @@
 <a href="https://arrazyfathan.com">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="media/banners/banner-espresso-dark.webp">
-    <source media="(prefers-color-scheme: light)" srcset="media/banners/banner-espresso-light.webp">
-    <img alt="Ar Razy Fathan Rabbani — Mobile Engineer (Android &amp; iOS)" src="media/banners/banner-espresso-light.webp">
+    <source media="(prefers-color-scheme: dark)" srcset="media/banners/banner-maroon-dark.webp">
+    <source media="(prefers-color-scheme: light)" srcset="media/banners/banner-maroon-light.webp">
+    <img alt="Ar Razy Fathan Rabbani — Mobile Engineer (Android &amp; iOS)" src="media/banners/banner-maroon-light.webp">
   </picture>
 </a>
 
 ## Recent GitHub Activity
+
+**2026-12-21** — watched repository [isfaaghyth/ghiath](https://github.com/isfaaghyth/ghiath)
 
 **2026-12-19** — watched repository [satvikpandurangi/MiBandNavigator](https://github.com/satvikpandurangi/MiBandNavigator)
 
@@ -21,8 +23,6 @@
 **2026-12-16** — watched repository [everettjf/carryseed](https://github.com/everettjf/carryseed)
 
 **2026-12-15** — pushed `main` to [arrazyfathan/landing-page](https://github.com/arrazyfathan/landing-page) at `835a62f`
-
-**2026-12-14** — watched repository [DeepanshuMishraa/leaf](https://github.com/DeepanshuMishraa/leaf)
                 
 <sub>Auto-updated from GitHub activity. Inspired by <a href="https://github.com/ZacSweers/ZacSweers/">Zac Sweers' auto-updating profile README</a>.</sub>
 
