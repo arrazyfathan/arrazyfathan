@@ -1,12 +1,14 @@
 <a href="https://arrazyfathan.com">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="media/banners/banner-sand-dark.webp">
-    <source media="(prefers-color-scheme: light)" srcset="media/banners/banner-sand-light.webp">
-    <img alt="Ar Razy Fathan Rabbani — Mobile Engineer (Android &amp; iOS)" src="media/banners/banner-sand-light.webp">
+    <source media="(prefers-color-scheme: dark)" srcset="media/banners/banner-espresso-dark.webp">
+    <source media="(prefers-color-scheme: light)" srcset="media/banners/banner-espresso-light.webp">
+    <img alt="Ar Razy Fathan Rabbani — Mobile Engineer (Android &amp; iOS)" src="media/banners/banner-espresso-light.webp">
   </picture>
 </a>
 
 ## Recent GitHub Activity
+
+**2026-12-26** — watched repository [ariaghora/tilde-browser](https://github.com/ariaghora/tilde-browser)
 
 **2026-12-25** — watched repository [itsivag/capdroid](https://github.com/itsivag/capdroid)
 
@@ -21,8 +23,6 @@
 **2026-12-22** — pushed `main` to [arrazyfathan/kbbi](https://github.com/arrazyfathan/kbbi) at `0867e5c`
 
 **2026-12-23** — watched repository [DeepanshuMishraa/sheet](https://github.com/DeepanshuMishraa/sheet)
-
-**2026-12-22** — watched repository [taylorotwell/tables](https://github.com/taylorotwell/tables)
                 
 <sub>Auto-updated from GitHub activity. Inspired by <a href="https://github.com/ZacSweers/ZacSweers/">Zac Sweers' auto-updating profile README</a>.</sub>
 
