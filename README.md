@@ -1,8 +1,8 @@
 <a href="https://arrazyfathan.com">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="media/banners/banner-espresso-dark.webp">
-    <source media="(prefers-color-scheme: light)" srcset="media/banners/banner-espresso-light.webp">
-    <img alt="Ar Razy Fathan Rabbani — Mobile Engineer (Android &amp; iOS)" src="media/banners/banner-espresso-light.webp">
+    <source media="(prefers-color-scheme: dark)" srcset="media/banners/banner-maroon-dark.webp">
+    <source media="(prefers-color-scheme: light)" srcset="media/banners/banner-maroon-light.webp">
+    <img alt="Ar Razy Fathan Rabbani — Mobile Engineer (Android &amp; iOS)" src="media/banners/banner-maroon-light.webp">
   </picture>
 </a>
 
