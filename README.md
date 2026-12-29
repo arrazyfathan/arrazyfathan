@@ -1,12 +1,16 @@
 <a href="https://arrazyfathan.com">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="media/banners/banner-maroon-dark.webp">
-    <source media="(prefers-color-scheme: light)" srcset="media/banners/banner-maroon-light.webp">
-    <img alt="Ar Razy Fathan Rabbani — Mobile Engineer (Android &amp; iOS)" src="media/banners/banner-maroon-light.webp">
+    <source media="(prefers-color-scheme: dark)" srcset="media/banners/banner-black-dark.webp">
+    <source media="(prefers-color-scheme: light)" srcset="media/banners/banner-black-light.webp">
+    <img alt="Ar Razy Fathan Rabbani — Mobile Engineer (Android &amp; iOS)" src="media/banners/banner-black-light.webp">
   </picture>
 </a>
 
 ## Recent GitHub Activity
+
+**2026-12-27** — watched repository [brocketdesign/cat-cursor](https://github.com/brocketdesign/cat-cursor)
+
+**2026-12-27** — watched repository [mrmans0n/compose-rules](https://github.com/mrmans0n/compose-rules)
 
 **2026-12-26** — watched repository [ariaghora/tilde-browser](https://github.com/ariaghora/tilde-browser)
 
@@ -19,10 +23,6 @@
 **2026-12-23** — pushed `main` to [arrazyfathan/tokubar](https://github.com/arrazyfathan/tokubar) at `9faf72e`
 
 **2026-12-22** — pushed `main` to [arrazyfathan/landing-page](https://github.com/arrazyfathan/landing-page) at `6667223`
-
-**2026-12-22** — pushed `main` to [arrazyfathan/kbbi](https://github.com/arrazyfathan/kbbi) at `0867e5c`
-
-**2026-12-23** — watched repository [DeepanshuMishraa/sheet](https://github.com/DeepanshuMishraa/sheet)
                 
 <sub>Auto-updated from GitHub activity. Inspired by <a href="https://github.com/ZacSweers/ZacSweers/">Zac Sweers' auto-updating profile README</a>.</sub>
 
