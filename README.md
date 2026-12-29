@@ -1,12 +1,14 @@
 <a href="https://arrazyfathan.com">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="media/banners/banner-black-dark.webp">
-    <source media="(prefers-color-scheme: light)" srcset="media/banners/banner-black-light.webp">
-    <img alt="Ar Razy Fathan Rabbani — Mobile Engineer (Android &amp; iOS)" src="media/banners/banner-black-light.webp">
+    <source media="(prefers-color-scheme: dark)" srcset="media/banners/banner-green-dark.webp">
+    <source media="(prefers-color-scheme: light)" srcset="media/banners/banner-green-light.webp">
+    <img alt="Ar Razy Fathan Rabbani — Mobile Engineer (Android &amp; iOS)" src="media/banners/banner-green-light.webp">
   </picture>
 </a>
 
 ## Recent GitHub Activity
+
+**2026-12-28** — pushed `main` to [arrazyfathan/landing-page](https://github.com/arrazyfathan/landing-page) at `ec4203e`
 
 **2026-12-27** — watched repository [brocketdesign/cat-cursor](https://github.com/brocketdesign/cat-cursor)
 
@@ -21,8 +23,6 @@
 **2026-12-24** — pushed `main` to [arrazyfathan/tokubar](https://github.com/arrazyfathan/tokubar) at `b27490c`
 
 **2026-12-23** — pushed `main` to [arrazyfathan/tokubar](https://github.com/arrazyfathan/tokubar) at `9faf72e`
-
-**2026-12-22** — pushed `main` to [arrazyfathan/landing-page](https://github.com/arrazyfathan/landing-page) at `6667223`
                 
 <sub>Auto-updated from GitHub activity. Inspired by <a href="https://github.com/ZacSweers/ZacSweers/">Zac Sweers' auto-updating profile README</a>.</sub>
 
