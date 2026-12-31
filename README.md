@@ -1,12 +1,16 @@
 <a href="https://arrazyfathan.com">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="media/banners/banner-green-dark.webp">
-    <source media="(prefers-color-scheme: light)" srcset="media/banners/banner-green-light.webp">
-    <img alt="Ar Razy Fathan Rabbani — Mobile Engineer (Android &amp; iOS)" src="media/banners/banner-green-light.webp">
+    <source media="(prefers-color-scheme: dark)" srcset="media/banners/banner-sand-dark.webp">
+    <source media="(prefers-color-scheme: light)" srcset="media/banners/banner-sand-light.webp">
+    <img alt="Ar Razy Fathan Rabbani — Mobile Engineer (Android &amp; iOS)" src="media/banners/banner-sand-light.webp">
   </picture>
 </a>
 
 ## Recent GitHub Activity
+
+**2026-12-29** — pushed `main` to [arrazyfathan/landing-page](https://github.com/arrazyfathan/landing-page) at `85f6f22`
+
+**2026-12-30** — watched repository [anomalyco/switchblade](https://github.com/anomalyco/switchblade)
 
 **2026-12-28** — pushed `main` to [arrazyfathan/landing-page](https://github.com/arrazyfathan/landing-page) at `ec4203e`
 
@@ -19,10 +23,6 @@
 **2026-12-25** — watched repository [itsivag/capdroid](https://github.com/itsivag/capdroid)
 
 **2026-12-23** — pushed `main` to [arrazyfathan/tokubar](https://github.com/arrazyfathan/tokubar) at `d54d28a`
-
-**2026-12-24** — pushed `main` to [arrazyfathan/tokubar](https://github.com/arrazyfathan/tokubar) at `b27490c`
-
-**2026-12-23** — pushed `main` to [arrazyfathan/tokubar](https://github.com/arrazyfathan/tokubar) at `9faf72e`
                 
 <sub>Auto-updated from GitHub activity. Inspired by <a href="https://github.com/ZacSweers/ZacSweers/">Zac Sweers' auto-updating profile README</a>.</sub>
 
